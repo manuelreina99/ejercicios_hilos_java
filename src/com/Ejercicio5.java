@@ -33,7 +33,6 @@ public class Ejercicio5 {
 		
 		
 		try {
-			
 			hilo.join();
 			System.out.println("Estado despues de start:"+ hilo.getState());
 			System.out.println("is alive?:"+ hilo.isAlive());
